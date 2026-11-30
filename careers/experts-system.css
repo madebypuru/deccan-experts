@@ -110,6 +110,8 @@ body.ex .how3 .h3c__art,body.ex .h3c__art:has(.h3c__ill--glass){background:trans
 /* a closed year's story is blurred to 1.7:1, which no label can make readable: above 760px its text waits for the year
    to open (hover, focus or scroll), and only its blurred, faint photo shows meanwhile */
 @media (min-width:761px){ .ab-yr:not(.is-on) .ab-yr__more p{visibility:hidden} }
+/* keyboard focus on every button: the site's own focus outline (.tm__tab), Figma Button / Icon Button State=Focus */
+.ex .btn:focus-visible,.ex .hx__cta:focus-visible,.ex .voices__more:focus-visible,.ex .arrows button:focus-visible{outline:2px solid var(--x-ink);outline-offset:2px}
 
 /* ---------- closing and footer: Experts v3 (Figma 251:472 Closing CTA, 251:487 Footer), on the 1216 shell ---------- */
 @media (min-width:821px){
