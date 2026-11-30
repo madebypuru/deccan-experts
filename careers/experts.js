@@ -126,13 +126,29 @@
 
   /* ---------- FAQ accordion ---------- */
 
-  /* ---------- the work: clicking a row opens it and plays its task in the panel ---------- */
+  /* ---------- the work: five tabs. Each plays its task while the bar under it fills, then hands over to the next;
+     clicking a tab jumps to it. It only runs on screen, holds while you point at it, and never runs for reduced motion. */
   $$("[data-tw]").forEach(tw => {
-    const rows = $$(".tw__r", tw), scenes = $$(".tw__sc", tw);
-    rows.forEach((r, i) => $(".tw__q", r).addEventListener("click", () => {
-      rows.forEach((x, k) => { x.classList.toggle("is-on", k === i); $(".tw__q", x).setAttribute("aria-expanded", k === i); });
+    const tabs = $$(".tw__tab", tw), scenes = $$(".tw__sc", tw), lines = $$(".tw__line", tw), count = $(".tw__count b", tw);
+    let cur = 0;
+    const show = (i) => {
+      cur = i;
+      tabs.forEach((t, k) => { t.classList.toggle("is-on", k === i); t.setAttribute("aria-selected", k === i); });
       scenes.forEach((s, k) => s.classList.toggle("is-on", k === i));
-    }));
+      lines.forEach((l, k) => l.classList.toggle("is-on", k === i));
+      count.textContent = String(i + 1).padStart(2, "0");
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener("click", () => show(i));
+      $(".tw__fill", t).addEventListener("animationend", () => { if (cur === i) show((i + 1) % tabs.length); });
+    });
+    if (REDUCED) return;
+    const hold = (on) => tw.classList.toggle("is-paused", on);
+    tw.addEventListener("pointerenter", () => hold(true));
+    tw.addEventListener("pointerleave", () => hold(false));
+    tw.addEventListener("focusin", () => hold(true));
+    tw.addEventListener("focusout", (e) => { if (!tw.contains(e.relatedTarget)) hold(false); });
+    new IntersectionObserver(([e]) => tw.classList.toggle("is-auto", e.isIntersecting), { threshold: 0.35 }).observe(tw);
   });
 
   $$(".qa").forEach(qa => {
@@ -172,11 +188,12 @@
     });
   }
 
-  /* ---------- how it works: the card nearest the middle of the screen is the active step; the arc turns to it ---------- */
+  /* ---------- how it works: the card nearest the middle of the screen is the active step, and that step opens
+     in the sticky list on the left (Figma "Deccan Experts Handoff" 130:230) ---------- */
 
   const how = $(".how3");
   if (how) {
-    const cards = $$(".h3c", how), lbls = $$(".arc__lbl", how), rot = $(".arc__rot", how);
+    const cards = $$(".h3c", how), lbls = $$(".hs__btn", how), rot = $(".arc__rot", how);
     const STEP = 15, R = 560;              // degrees between labels; ring radius in the svg's units (centre sits off to the left)
     // tick ring + two faint orbits, drawn once
     if (rot) {
@@ -190,6 +207,7 @@
     const arc = $(".arc", how);
     const st = { v: 0 };
     const place = () => {
+      if (!arc) return;
       const h = arc.clientHeight, scale = 1200 / 1200;          // svg is drawn at 1:1 px
       const cx = -380, cy = h / 2;                                // ring centre in .arc coordinates (its right edge lands at x=180)
       lbls.forEach((l, k) => {
@@ -204,7 +222,7 @@
       if (i === cur) return;
       cur = i;
       cards.forEach((c, k) => c.classList.toggle("is-on", k === i));
-      lbls.forEach((l, k) => l.classList.toggle("is-on", k === i));
+      lbls.forEach((l, k) => { l.parentElement.classList.toggle("is-on", k === i); l.setAttribute("aria-current", k === i ? "step" : "false"); });
       if (window.gsap && !REDUCED) gsap.to(st, { v: i, duration: 1, ease: "power3.inOut", onUpdate: place });
       else { st.v = i; place(); }
     };

@@ -13,14 +13,18 @@
 <link rel="stylesheet" href="site.css?v=1793001968">
 <link rel="stylesheet" href="about.css?v=1793001968">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="hero.css?v=1793366324">
-<link rel="stylesheet" href="experts.css?v=1793366207">
-<link rel="stylesheet" href="experts-theme.css?v=1793363768">
-<link rel="stylesheet" href="flow.css?v=1793003508">
-<link rel="stylesheet" href="why.css?v=1793366495">
+<link rel="stylesheet" href="hero.css?v=1130a">
+<link rel="stylesheet" href="experts.css?v=1130a">
+<link rel="stylesheet" href="experts-theme.css?v=1130d">
+<link rel="stylesheet" href="flow.css?v=1130a">
+<link rel="stylesheet" href="why.css?v=1130a">
 <script>document.documentElement.classList.add("js")</script>
 <script>/* grid version: experts.html?style=grid */ if (/[?&]style=grid\b/.test(location.search)) document.documentElement.classList.add("gx")</script>
-<link rel="stylesheet" href="grid.css?v=1793364354">
+<link rel="stylesheet" href="grid.css?v=1130a">
+<link rel="stylesheet" href="fig/fig-shared.css?v=1130a">
+<link rel="stylesheet" href="fig/fig-home-a.css?v=1130a">
+<link rel="stylesheet" href="fig/fig-home-b.css?v=1130a">
+<link rel="stylesheet" href="fig/fig-notes.css?v=1130i">
 </head>
 <body class="ex">
 
@@ -30,44 +34,36 @@
   <nav class="nav" aria-label="Primary">
     <a class="ex-brand" href="#top" aria-label="Deccan Experts home"><img class="nav__logo" src="img/experts/logo-header.svg" width="116" height="36" alt=""></a>
     <div class="nav__links">
-      <a href="#roles">Opportunities</a>
-      <a href="#how">How it works</a>
-      <a href="about.html">About Us</a>
-      <a href="#blogs">Blogs</a>
-      <a href="#voices">Testimonials</a>
-      <a href="#faq">Help Centre</a>
+      <a href="experts-about.html">About Us</a>
+      <a href="experts-blog.html">Blogs</a>
+      <a href="experts-testimonials.html">Testimonials</a>
+      <a href="experts-help.html">Help Centre</a>
     </div>
-    <a class="btn" href="#apply">Apply Now</a>
+    <a class="btn" href="#apply">Apply Now <img class="bend" src="img/arrow-bend-2.svg" alt=""></a>
   </nav>
 </header>
 
 <main>
   <section class="hx" aria-label="Join the network">
+    <img class="hx__bg" src="img/experts/grove.webp" width="993" height="1024" alt="" fetchpriority="high">
     <div class="hx__guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <div class="hx__grain" aria-hidden="true"></div>
-    <div class="hx__stage" data-lightlines data-dir="-1" data-top=".41">
-      <img class="hx__photo" src="img/experts/hero-table.webp" srcset="img/experts/hero-table-sm.webp 1200w, img/experts/hero-table.webp 2400w" sizes="(max-width:820px) 210vw, 112vw" alt="Seven domain experts at work along a long glowing table: a physician, a lawyer, a software engineer, a chemist, a mathematician, a linguist and a robotics engineer." fetchpriority="high">
-    </div>
-    <div class="hx__shade" aria-hidden="true"></div>
-    <div class="hx__stage hx__stage--top">
-      <div class="hx__dim" aria-hidden="true"></div>
-      <div class="hx__faces"></div>
-    </div>
     <div class="hx__in">
       <div class="hx__copy">
         <p class="hx__eyebrow" data-reveal><i></i>Curated global talent</p>
-        <h1 data-reveal="words">Join the Top 1% <em>shaping</em> Tomorrow’s AI.</h1>
-        <p class="hx__lede" data-reveal>A global network of domain experts training and evaluating the AI behind the world’s leading labs. Remote, paid in USD, on your schedule.</p>
+        <h1 data-reveal="words">Join the Top 1%<br>shaping Tomorrow’s AI.</h1>
       </div>
-      <div class="hx__ctas" data-reveal>
-        <a class="hx__cta hx__cta--a" href="#apply">Apply Now <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l5 5-5 5M8 3l5 5-5 5"/></svg></a>
-        <a class="hx__cta hx__cta--b" href="#roles">Explore roles</a>
+      <div class="hx__side">
+        <p class="hx__lede" data-reveal>A global network of domain experts training and evaluating the AI behind the world’s leading labs. Remote, paid in USD, on your schedule.</p>
+        <div class="hx__ctas" data-reveal>
+          <a class="hx__cta hx__cta--a" href="#apply">Apply Now <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l5 5-5 5M8 3l5 5-5 5"/></svg></a>
+          <a class="hx__cta hx__cta--b" href="#roles">Explore roles</a>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="trust ex-trust" aria-label="Trusted by leading labs, investors and press">
-    <div class="trust__glow" aria-hidden="true"><img src="img/glow-bg-blur.webp" alt=""></div>
+    <div class="trust__glow" aria-hidden="true"><img src="img/experts/fig/home-a/trust-glow.webp" alt=""></div>
     <div class="shell sec-title ex-trust__head">
       <div>
         <p class="eyebrow ex-eyebrow" data-reveal>// trusted by</p>
@@ -127,25 +123,34 @@
     </div>
   </section>
 
+  <section class="how4" id="how">
+    <div class="shell how4__head">
+      <p class="eyebrow ex-eyebrow" data-reveal>// how it works</p>
+      <h2 class="h2" data-reveal="words">From sign up to <em class="ex-it">paid project work.</em></h2>
+    </div>
+    <div class="shell how4__wrap">
+      <span class="how4__flag" data-reveal>Earning starts here</span>
+      <ol class="how4__track"><li class="" data-reveal><span class="how4__n">01</span><h3>Request Invite</h3><span class="how4__t">~5 min</span><p class="how4__do">Tell us who you are and where your expertise lies.</p><p class="how4__get"><small>You get</small>A profile in review.</p></li><li class="" data-reveal><span class="how4__n">02</span><h3>Profile Evaluation</h3><span class="how4__t">~5 business days</span><p class="how4__do">We verify your background, credentials and domain depth.</p><p class="how4__get"><small>You get</small>A decision on your application.</p></li><li class="" data-reveal><span class="how4__n">03</span><h3>Induction</h3><span class="how4__t">Online</span><p class="how4__do">Get onboarded and calibrated on our standards and tooling.</p><p class="how4__get"><small>You get</small>The standards every project is held to.</p></li><li class="is-paid" data-reveal><span class="how4__n">04</span><h3>Paid Launchpad</h3><span class="how4__t">Paid</span><p class="how4__do">Prove your judgment on real, paid trial tasks.</p><p class="how4__get"><small>You get</small>Your first pay, in USD.</p></li><li class="is-paid" data-reveal><span class="how4__n">05</span><h3>Project Deployment</h3><span class="how4__t">Ongoing · paid</span><p class="how4__do">Move onto live client projects and earn for your impact.</p><p class="how4__get"><small>You get</small>Live client work, paid biweekly.</p></li></ol>
+    </div>
+  </section>
+
   <section class="how3" id="how">
-    <div class="shell how3__grid">
-      <div class="how3__left">
-        <div class="how3__head">
+    <div class="shell how3__top">
+      <div class="how3__head">
           <p class="eyebrow ex-eyebrow" data-reveal>// how it works</p>
           <h2 class="h2" data-reveal="words">From sign up to <em class="ex-it">paid project work.</em></h2>
           <p class="lede" data-reveal>Five steps: request an invite, get your profile evaluated, complete induction, prove yourself on a paid launchpad, then deploy onto live projects.</p>
         </div>
-        <div class="arc" aria-label="Steps">
-          <svg class="arc__ring" viewBox="-600 -600 1200 1200" aria-hidden="true"><g class="arc__rot"></g></svg>
-          <span class="arc__node" aria-hidden="true"><i></i></span>
-          <ol class="arc__list">
-          <li><button class="arc__lbl" data-i="0"><b>Request Invite</b><small>~5 min</small></button></li>
-          <li><button class="arc__lbl" data-i="1"><b>Profile Evaluation</b><small>~5 business days</small></button></li>
-          <li><button class="arc__lbl" data-i="2"><b>Induction</b><small>Online</small></button></li>
-          <li><button class="arc__lbl" data-i="3"><b>Paid Launchpad</b><small>Paid</small></button></li>
-          <li><button class="arc__lbl" data-i="4"><b>Project Deployment</b><small>Ongoing · paid</small></button></li>
-          </ol>
-        </div>
+    </div>
+    <div class="shell how3__grid">
+      <div class="how3__left">
+        <ol class="hsteps" aria-label="Steps">
+          <li class="hs is-on"><button class="hs__btn" type="button" data-i="0" aria-current="step"><span class="hs__n">01</span><span class="hs__t">Request Invite</span><span class="hs__w">~5 min</span></button><div class="hs__more"><p>Tell us who you are and where your expertise lies.</p></div></li>
+          <li class="hs"><button class="hs__btn" type="button" data-i="1" aria-current="false"><span class="hs__n">02</span><span class="hs__t">Profile Evaluation</span><span class="hs__w">~5 business days</span></button><div class="hs__more"><p>We verify your background, credentials and domain depth.</p></div></li>
+          <li class="hs"><button class="hs__btn" type="button" data-i="2" aria-current="false"><span class="hs__n">03</span><span class="hs__t">Induction</span><span class="hs__w">Online</span></button><div class="hs__more"><p>Get onboarded and calibrated on our standards and tooling.</p></div></li>
+          <li class="hs"><button class="hs__btn" type="button" data-i="3" aria-current="false"><span class="hs__n">04</span><span class="hs__t">Paid Launchpad</span><span class="hs__w">Paid</span></button><div class="hs__more"><p>Prove your judgment on real, paid trial tasks.</p></div></li>
+          <li class="hs"><button class="hs__btn" type="button" data-i="4" aria-current="false"><span class="hs__n">05</span><span class="hs__t">Project Deployment</span><span class="hs__w">Ongoing · paid</span></button><div class="hs__more"><p>Move onto live client projects and earn for your impact.</p></div></li>
+        </ol>
       </div>
       <div class="how3__cards">
         <article class="h3c is-on" data-i="0">
@@ -328,6 +333,7 @@ text{font-family:"Inter Display","Inter",system-ui,sans-serif;font-variation-set
       </div>
     </div>
   </section>
+  <script>/* How it works: the illustrated steps (Figma "Deccan Experts Handoff" 130:230) by default, the timeline at ?how=timeline */ document.querySelector(/[?&]how=timeline\b/.test(location.search)?".how3":".how4").remove()</script>
 
   <section class="flow flow--list" id="work">
     <div class="shell flow__head">
@@ -335,7 +341,8 @@ text{font-family:"Inter Display","Inter",system-ui,sans-serif;font-variation-set
       <h2 class="h2" data-reveal="words">How experts <em class="ex-it">help AI learn.</em></h2>
     </div>
     <div class="shell tw" data-tw data-reveal>
-      <div class="tw__panel" data-illos aria-hidden="true">
+      <div class="tw__tabs" role="tablist" aria-label="Kinds of work"><button class="tw__tab is-on" role="tab" aria-selected="true"><i class="tw__fill" aria-hidden="true"></i><span class="tw__n">01</span>Capture</button><button class="tw__tab" role="tab" aria-selected="false"><i class="tw__fill" aria-hidden="true"></i><span class="tw__n">02</span>Rank</button><button class="tw__tab" role="tab" aria-selected="false"><i class="tw__fill" aria-hidden="true"></i><span class="tw__n">03</span>Trace</button><button class="tw__tab" role="tab" aria-selected="false"><i class="tw__fill" aria-hidden="true"></i><span class="tw__n">04</span>Write</button><button class="tw__tab" role="tab" aria-selected="false"><i class="tw__fill" aria-hidden="true"></i><span class="tw__n">05</span>Review</button></div>
+      <div class="tw__stage"><div class="tw__panel" data-illos aria-hidden="true">
         <div class="tw__sc is-on" data-s="0"><div class="eo">
           <div class="eo-win"><div class="eo-bar"><span class="eo-tab is-on">Head-mount cam</span><i></i><span class="eo-tab">Kitchen</span><i></i><span class="eo-tab">Take 03</span><span class="eo-st eo-st--r"><b></b>Recording</span></div><div class="eo-prog"><i></i></div>
             <div class="eo-view"><i class="eo-view__c"></i><i class="eo-view__c"></i><i class="eo-view__c"></i><i class="eo-view__c"></i><span class="eo-view__aim"></span><span class="eo-view__tc">00:14</span><span class="eo-view__task">Pour-over coffee</span></div>
@@ -375,29 +382,8 @@ text{font-family:"Inter Display","Inter",system-ui,sans-serif;font-variation-set
             <div class="eo-fix"><p class="eo-k">Your correction</p><p>It isn’t visible from the Moon; even from low orbit it’s barely visible.</p></div>
           </div>
         </div></div>
-        </div>
-      <div class="tw__list">
-        <div class="tw__r is-on" data-i="0">
-          <button class="tw__q" aria-expanded="true"><span>Capture.</span><span class="tw__n">01</span></button>
-          <div class="tw__a"><div><p class="tw__line">Capture real-world demonstrations that teach AI to perceive, reason and act — just wear the head-mount camera. The fastest-growing frontier.</p></div></div>
-        </div>
-        <div class="tw__r" data-i="1">
-          <button class="tw__q" aria-expanded="false"><span>Rank.</span><span class="tw__n">02</span></button>
-          <div class="tw__a"><div><p class="tw__line">Compare multiple AI responses and pick the one that best matches intent — factual, clear and genuinely helpful.</p></div></div>
-        </div>
-        <div class="tw__r" data-i="2">
-          <button class="tw__q" aria-expanded="false"><span>Trace.</span><span class="tw__n">03</span></button>
-          <div class="tw__a"><div><p class="tw__line">Trace a model’s reasoning step by step and score where it holds up — or breaks down.</p></div></div>
-        </div>
-        <div class="tw__r" data-i="3">
-          <button class="tw__q" aria-expanded="false"><span>Write.</span><span class="tw__n">04</span></button>
-          <div class="tw__a"><div><p class="tw__line">Write gold-standard prompt &amp; answer pairs that set the bar for “correct”.</p></div></div>
-        </div>
-        <div class="tw__r" data-i="4">
-          <button class="tw__q" aria-expanded="false"><span>Review.</span><span class="tw__n">05</span></button>
-          <div class="tw__a"><div><p class="tw__line">Flag hallucinations, unsafe advice and factual gaps using deep domain judgment.</p></div></div>
-        </div>
-      </div>
+      </div></div>
+      <div class="tw__cap" aria-live="polite"><p class="tw__line is-on">Capture real-world demonstrations that teach AI to perceive, reason and act — just wear the head-mount camera. The fastest-growing frontier.</p><p class="tw__line">Compare multiple AI responses and pick the one that best matches intent — factual, clear and genuinely helpful.</p><p class="tw__line">Trace a model’s reasoning step by step and score where it holds up — or breaks down.</p><p class="tw__line">Write gold-standard prompt &amp; answer pairs that set the bar for “correct”.</p><p class="tw__line">Flag hallucinations, unsafe advice and factual gaps using deep domain judgment.</p><span class="tw__count"><b>01</b> / 05</span></div>
     </div>
   </section>
 
@@ -501,7 +487,7 @@ text{font-family:"Inter Display","Inter",system-ui,sans-serif;font-variation-set
         <p class="eyebrow ex-eyebrow" data-reveal>// insights</p>
         <h2 class="h2" data-reveal="words">Blogs and <em class="ex-it">insights.</em></h2>
       </div>
-      <a class="btn" href="#" data-reveal>All articles <img class="bend" src="img/arrow-bend-2.svg" alt=""></a>
+      <a class="btn" href="experts-blog.html" data-reveal>All articles <img class="bend" src="img/arrow-bend-2.svg" alt=""></a>
     </div>
     <div class="shell ex-blogs__grid">
       <a class="post" href="#" data-reveal>
@@ -531,8 +517,9 @@ text{font-family:"Inter Display","Inter",system-ui,sans-serif;font-variation-set
   <section class="faq shell" id="faq">
     <div class="ex-faq__head">
       <p class="eyebrow ex-eyebrow" data-reveal>// faq</p>
-      <h2 class="faq__title"><span>Frequently Asked</span><em>Questions</em></h2>
-      <p class="lede disp">Everything you need to know about joining the network, the work, and how you get paid. Still curious? Email <a href="mailto:support@deccanexperts.ai">support@deccanexperts.ai</a>.</p>
+      <h2 class="faq__title">Frequently Asked Questions</h2>
+      <p class="lede disp">Everything you need to know about joining the network, the work, and how you get paid. Still curious? Email</p>
+      <a class="ex-faq__mail" href="mailto:support@deccanexperts.ai">support@deccanexperts.ai</a>
     </div>
     <div class="faq__list">
       <div class="qa is-open"><button class="qa__q" aria-expanded="true"><span class="qa__n">01.</span><span class="qa__t">Is this network only for AI professionals?</span><img src="img/plus.svg" alt=""></button><div class="qa__a"><div><p>No — we welcome experts from diverse fields and with a wide range of skills who can contribute to training and evaluating AI models.</p></div></div></div>
@@ -544,25 +531,23 @@ text{font-family:"Inter Display","Inter",system-ui,sans-serif;font-variation-set
     </div>
   </section>
 
-  <section class="exc" id="apply" aria-label="Join the network">
-    <div class="exc__scene" aria-hidden="true" data-lightlines data-dir="1" data-top=".6">
-      <img class="exc__img" src="img/experts/cta-table.webp" srcset="img/experts/cta-table-sm.webp 1200w, img/experts/cta-table.webp 2000w" sizes="100vw" alt="" loading="lazy">
-    </div>
-    <div class="exc__guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <div class="shell exc__in">
-      <div class="exc__copy">
-        <p class="hx__eyebrow" data-reveal><i></i>New cohort open</p>
-        <h2 data-reveal="words">Join our community of <em>Top 1%</em> global experts.</h2>
-      </div>
-      <div class="exc__ctas" data-reveal>
-        <a class="hx__cta hx__cta--a" href="#">Apply Now <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l5 5-5 5M8 3l5 5-5 5"/></svg></a>
-        <a class="hx__cta hx__cta--b" href="#roles">Explore roles</a>
-      </div>
-    </div>
-  </section>
 </main>
 
 <div class="closing">
+  <section class="exj" id="apply" aria-label="Join the network">
+    <div class="exj__bg" aria-hidden="true"><img src="img/experts/cta-circle.webp" srcset="img/experts/cta-circle-sm.webp 1400w, img/experts/cta-circle.webp 2600w" sizes="1911px" width="2600" height="985" alt="" loading="lazy"></div>
+    <div class="exj__in">
+      <div class="exj__guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="exj__copy">
+        <p class="hx__eyebrow" data-reveal><i></i>New cohort open</p>
+        <h2 data-reveal="words">Join our community of <span>Top 1%</span> global experts.</h2>
+        <div class="exj__ctas" data-reveal>
+          <a class="hx__cta hx__cta--a" href="#">Apply Now <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l5 5-5 5M8 3l5 5-5 5"/></svg></a>
+          <a class="hx__cta hx__cta--b" href="#roles">Explore roles</a>
+        </div>
+      </div>
+    </div>
+  </section>
   <footer class="exf">
     <div class="shell exf__grid">
       <div class="exf__brand">
@@ -570,13 +555,13 @@ text{font-family:"Inter Display","Inter",system-ui,sans-serif;font-variation-set
         <p>A selective network connecting the world’s top domain experts to the labs building frontier AI.</p>
         <address>Deccan AI Inc. · Hyderabad · Bay Area<br><a href="mailto:support@deccanexperts.ai">support@deccanexperts.ai</a></address>
       </div>
-      <nav class="exf__col" aria-label="Explore"><h5>// Explore</h5><a href="#roles">Opportunities</a><a href="#how">How it works</a><a href="#voices">Testimonials</a><a href="#blogs">Blog</a><a href="#faq">Help Centre</a></nav>
-      <nav class="exf__col" aria-label="Company"><h5>// Company</h5><a href="about.html">About</a><a href="about.html">Leadership</a><a href="#">Press</a><a href="index.html">Careers at Deccan</a></nav>
+      <nav class="exf__col" aria-label="Explore"><h5>// Explore</h5><a href="#roles">Opportunities</a><a href="#how">How it works</a><a href="experts-testimonials.html">Testimonials</a><a href="experts-blog.html">Blog</a><a href="experts-help.html">Help Centre</a></nav>
+      <nav class="exf__col" aria-label="Company"><h5>// Company</h5><a href="experts-about.html">About</a><a href="experts-about.html">Leadership</a><a href="#">Press</a><a href="index.html">Careers at Deccan</a></nav>
       <div class="exf__news">
         <h5>// Newsletter</h5>
         <p>Roles, insights and network news.</p>
         <form class="news" onsubmit="event.preventDefault(); this.classList.add('is-done')">
-          <label class="news__field"><span class="sr">Email address</span><input type="email" required placeholder="you@domain.com" autocomplete="email"></label>
+          <label class="news__field"><span class="sr">Email address</span><input type="email" required placeholder="Your email" autocomplete="email"></label>
           <button class="btn" type="submit">Subscribe <img class="bend" src="img/arrow-bend-2.svg" alt=""></button>
           <span class="news__ok" aria-live="polite"><img src="img/hp/dot-done.svg" alt="">You’re on the list.</span>
         </form>
@@ -600,10 +585,11 @@ text{font-family:"Inter Display","Inter",system-ui,sans-serif;font-variation-set
 <script src="wire.js?v=1793001968"></script>
 <script src="why.js?v=1793364148"></script>
 <script src="voices.js?v=1793001968"></script>
-<script src="hero.js?v=1793366324"></script>
+<script src="hero.js?v=1793617642"></script>
 <script src="flow.js?v=1793003508"></script>
-<script src="experts.js?v=1793365761"></script>
-<script src="lightlines.js?v=1793364478"></script>
+<script src="experts.js?v=1795507975"></script>
 <script src="grid.js?v=1793294464"></script>
+<script src="fig/fig-home-a.js?v=1"></script>
+<script src="fig/fig-home-b.js?v=1"></script>
 </body>
 </html>

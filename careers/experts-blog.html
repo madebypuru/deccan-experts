@@ -13,15 +13,18 @@
 <link rel="stylesheet" href="site.css?v=1793001968">
 <link rel="stylesheet" href="about.css?v=1793001968">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="hero.css?v=1793700001">
-<link rel="stylesheet" href="experts.css?v=1794300104">
-<link rel="stylesheet" href="experts-theme.css?v=1793617642">
-<link rel="stylesheet" href="flow.css?v=1793617642">
-<link rel="stylesheet" href="why.css?v=1793700001">
+<link rel="stylesheet" href="hero.css?v=1130a">
+<link rel="stylesheet" href="experts.css?v=1130a">
+<link rel="stylesheet" href="experts-theme.css?v=1130d">
+<link rel="stylesheet" href="flow.css?v=1130a">
+<link rel="stylesheet" href="why.css?v=1130a">
 <script>document.documentElement.classList.add("js")</script>
 <script>/* grid version: experts.html?style=grid */ if (/[?&]style=grid\b/.test(location.search)) document.documentElement.classList.add("gx")</script>
-<link rel="stylesheet" href="grid.css?v=1793364354">
-<link rel="stylesheet" href="pages.css?v=40">
+<link rel="stylesheet" href="grid.css?v=1130a">
+<link rel="stylesheet" href="pages.css?v=1130a">
+<link rel="stylesheet" href="fig/fig-shared.css?v=1130a">
+<link rel="stylesheet" href="fig/fig-blog.css?v=2">
+<link rel="stylesheet" href="fig/fig-notes.css?v=1130i">
 </head>
 <body class="ex pg">
 
@@ -31,20 +34,20 @@
   <nav class="nav" aria-label="Primary">
     <a class="ex-brand" href="experts.html" aria-label="Deccan Experts home"><img class="nav__logo" src="img/experts/logo-header.svg" width="116" height="36" alt=""></a>
     <div class="nav__links">
-      <a href="experts.html#roles">Opportunities</a>
-      <a href="experts.html#how">How it works</a>
       <a href="experts-about.html">About Us</a>
       <a href="experts-blog.html" aria-current="page">Blogs</a>
       <a href="experts-testimonials.html">Testimonials</a>
       <a href="experts-help.html">Help Centre</a>
     </div>
-    <a class="btn" href="experts.html#apply">Apply Now</a>
+    <a class="btn" href="experts.html#apply">Apply Now <img class="bend" src="img/arrow-bend-2.svg" alt=""></a>
   </nav>
 </header>
 
 <main>
 
   <section class="bl-hero" aria-labelledby="bl-title">
+    <div class="bl-glow bl-glow--a" aria-hidden="true"><img src="img/experts/blog-glow.webp" alt=""></div>
+    <div class="bl-glow bl-glow--b" aria-hidden="true"><img src="img/experts/blog-glow.webp" alt=""></div>
     <div class="shell">
       <div class="bl-hero__head">
         <p class="eyebrow ex-eyebrow" data-reveal>// Blog</p>
@@ -54,18 +57,8 @@
       <div class="bl-grid" data-blog data-reveal>
         <a class="bl-card bl-card--lead" href="#" data-cat="ai-news">
           <span class="bl-card__img"><img src="img/office-2.png" alt="" loading="lazy"></span>
-          <span class="bl-card__meta">AI News · <time datetime="2025-05-23">May 23, 2025</time></span>
-          <span class="bl-card__t">The AI Got It Right Yesterday. Ask Again Tomorrow.</span>
-        </a>
-        <a class="bl-card" href="#" data-cat="article">
-          <span class="bl-card__img"><img src="img/about/hero-3.webp" alt="" loading="lazy"></span>
-          <span class="bl-card__meta">Article · <time datetime="2025-05-18">May 18, 2025</time></span>
-          <span class="bl-card__t">The Freelancers Who Will Thrive in an AI World All Have One Thing in Common</span>
-        </a>
-        <a class="bl-card" href="#" data-cat="article">
-          <span class="bl-card__img"><img src="img/office-5.png" alt="" loading="lazy"></span>
-          <span class="bl-card__meta">Article · <time datetime="2025-05-09">May 9, 2025</time></span>
-          <span class="bl-card__t">Why the AI Model You Trust Is Only as Good as Who Trained It</span>
+          <span class="bl-card__txt"><span class="bl-card__meta">AI News · <time datetime="2025-05-23">May 23, 2025</time></span>
+          <span class="bl-card__t">The AI Got It Right Yesterday.<br> Ask Again Tomorrow.</span></span>
         </a>
         <a class="bl-card" href="#" data-cat="career">
           <span class="bl-card__img"><img src="img/office-1.png" alt="" loading="lazy"></span>
@@ -77,15 +70,25 @@
           <span class="bl-card__meta">Market · <time datetime="2025-04-15">Apr 15, 2025</time></span>
           <span class="bl-card__t">Inside the Economics of AI Data Work in 2025</span>
         </a>
-        <a class="bl-card" href="#" data-cat="healthcare">
-          <span class="bl-card__img"><img src="img/office-6.png" alt="" loading="lazy"></span>
-          <span class="bl-card__meta">Healthcare · <time datetime="2025-04-02">Apr 2, 2025</time></span>
-          <span class="bl-card__t">Clinical AI Needs Clinicians: A Field Report</span>
+        <a class="bl-card" href="#" data-cat="article">
+          <span class="bl-card__img"><img src="img/about/hero-3.webp" alt="" loading="lazy"></span>
+          <span class="bl-card__meta">Article · <time datetime="2025-05-18">May 18, 2025</time></span>
+          <span class="bl-card__t">The Freelancers Who Will Thrive in an AI World All Have One Thing in Common</span>
+        </a>
+        <a class="bl-card" href="#" data-cat="article">
+          <span class="bl-card__img"><img src="img/office-5.png" alt="" loading="lazy"></span>
+          <span class="bl-card__meta">Article · <time datetime="2025-05-09">May 9, 2025</time></span>
+          <span class="bl-card__t">Why the AI Model You Trust Is Only as Good as Who Trained It</span>
         </a>
         <a class="bl-card" href="#" data-cat="healthcare">
           <span class="bl-card__img"><img src="img/office-7.png" alt="" loading="lazy"></span>
           <span class="bl-card__meta">Healthcare · <time datetime="2025-03-21">Mar 21, 2025</time></span>
           <span class="bl-card__t">The Global Physician Shortage and What It Means for Specialists</span>
+        </a>
+        <a class="bl-card" href="#" data-cat="healthcare">
+          <span class="bl-card__img"><img src="img/office-6.png" alt="" loading="lazy"></span>
+          <span class="bl-card__meta">Healthcare · <time datetime="2025-04-02">Apr 2, 2025</time></span>
+          <span class="bl-card__t">Clinical AI Needs Clinicians: A Field Report</span>
         </a>
       </div>
     </div>
@@ -94,6 +97,20 @@
 </main>
 
 <div class="closing">
+  <section class="exj" aria-label="Join the network">
+    <div class="exj__bg" aria-hidden="true"><img src="img/experts/cta-circle.webp" srcset="img/experts/cta-circle-sm.webp 1400w, img/experts/cta-circle.webp 2600w" sizes="1911px" width="2600" height="985" alt="" loading="lazy"></div>
+    <div class="exj__in">
+      <div class="exj__guides" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="exj__copy">
+        <p class="hx__eyebrow" data-reveal><i></i>New cohort open</p>
+        <h2 data-reveal="words">Join our community of <span>Top 1%</span> global experts.</h2>
+        <div class="exj__ctas" data-reveal>
+          <a class="hx__cta hx__cta--a" href="#">Apply Now <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3l5 5-5 5M8 3l5 5-5 5"/></svg></a>
+          <a class="hx__cta hx__cta--b" href="experts.html#roles">Explore roles</a>
+        </div>
+      </div>
+    </div>
+  </section>
   <footer class="exf">
     <div class="shell exf__grid">
       <div class="exf__brand">
@@ -107,7 +124,7 @@
         <h5>// Newsletter</h5>
         <p>Roles, insights and network news.</p>
         <form class="news" onsubmit="event.preventDefault(); this.classList.add('is-done')">
-          <label class="news__field"><span class="sr">Email address</span><input type="email" required placeholder="you@domain.com" autocomplete="email"></label>
+          <label class="news__field"><span class="sr">Email address</span><input type="email" required placeholder="Your email" autocomplete="email"></label>
           <button class="btn" type="submit">Subscribe <img class="bend" src="img/arrow-bend-2.svg" alt=""></button>
           <span class="news__ok" aria-live="polite"><img src="img/hp/dot-done.svg" alt="">You’re on the list.</span>
         </form>
@@ -135,6 +152,7 @@
 <script src="flow.js?v=1793003508"></script>
 <script src="experts.js?v=1794300101"></script>
 <script src="grid.js?v=1793294464"></script>
-<script src="pages.js?v=7"></script>
+<script src="pages.js?v=8"></script>
+<script src="fig/fig-blog.js?v=1"></script>
 </body>
 </html>

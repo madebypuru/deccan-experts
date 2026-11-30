@@ -1,0 +1,102 @@
+/* Figma match overrides: home-a (Deccan Experts Handoff). Loaded last.
+   Home frame 130:3 sections 1–4: hero 130:7, trusted-by 130:39, roles 130:112, how it works 130:230.
+   "Inter Display" in the Figma = Inter at its 32pt optical size. */
+
+/* ---------- 1. hero (130:7): 895px frame, photo 1440×1516.6 hanging 74px below it ---------- */
+@media (min-width:821px){
+  .hx{height:max(700px,min(895px,calc(100vh - var(--bar,0px))))}
+  .hx__bg{top:auto;bottom:-74.2px;height:auto;min-height:0;aspect-ratio:1440/1516.575;object-fit:fill}
+}
+
+/* ---------- 2. trusted by (130:39): 1075px wide panel, Figma column widths, teal glow band ---------- */
+body.ex .ex-trust .trust__glow{left:calc(50% - 785px);top:241px;width:1686px;height:341px;opacity:.6;-webkit-mask-image:none;mask-image:none}
+body.ex .ex-trust .trust__glow img{filter:blur(110px)}
+.ex-trust .cellt__lbl,.ex-trust .cellt__note{font-family:"Inter",system-ui,sans-serif;font-variation-settings:"opsz" 32}
+@media (min-width:821px){
+  .ex-trust .cellt{width:min(1075px,100% - 2*var(--gutter));margin-left:max(var(--gutter),(100% - var(--shell))/2)}
+  .ex-trust .cellt__row--5{grid-template-columns:214.6fr 189fr 240fr 249fr 180fr}
+  .ex-trust .cellt__row--3{grid-template-columns:178.5fr 196fr 161fr}
+}
+
+/* ---------- 3. roles open for you (130:112) ---------- */
+.ex-roles h2 .ex-it,.how3 h2 .ex-it{font-family:var(--display);font-style:normal}
+.ex-job__lvl,.ex-job h4,.ex-job__rate{font-family:"Inter",system-ui,sans-serif;font-variation-settings:"opsz" 32}
+.ex-job h4{font-weight:400;font-size:21px;line-height:25.2px;letter-spacing:-.7px}
+.ex-job__rate{font-size:26px;line-height:26px;letter-spacing:-.8px}
+.ex-job__rate small{margin-left:0;font-size:14px;line-height:14px;color:rgba(255,255,255,.6)}
+@media (min-width:821px){
+  /* the panel's top rule runs the full width; the three 358px cards sit at its left */
+  .ex-jobs{grid-template-columns:repeat(3,minmax(0,358px))}
+  .ex-more{width:min(1075px,100% - 2*var(--gutter))}
+}
+
+/* ---------- 4. how it works (130:230) ---------- */
+.how3__head .lede{max-width:560px}
+.hs__n,.hs__w,.hs__more p{font-family:"Inter",system-ui,sans-serif;font-variation-settings:"opsz" 32}
+.hs__w{color:#1daf9c}
+body.ex .how3 .h3c__art{background:#121212}
+body.ex .how3 .h3c__art::after{display:none}
+/* the three live illustrations, placed as in the Figma frames (129:5428, 129:5534, 129:5634) */
+@media (min-width:821px){
+  .how3 .h3c__ill--glass{inset:auto;display:block}
+  .how3 .h3c[data-i="2"] .h3c__ill--glass{left:16.5px;top:5.3px;width:502.46px;height:328.83px}
+  .how3 .h3c[data-i="3"] .h3c__ill--glass{left:calc(50% - .25px);top:-.69px;width:502.46px;height:328.83px;transform:translateX(-50%)}
+  .how3 .h3c[data-i="4"] .h3c__ill--glass{left:8.75px;top:-1px;width:518px;height:339px}
+}
+
+/* step 2 (129:5426): one picture, 535×339 from the card's left edge */
+.fh2{display:block}
+.fh2 img{position:absolute;left:-.5px;top:-1.06px;width:535px;height:339px;max-width:none;object-fit:cover}
+
+/* step 1 (129:5385): halftone ground, glass cubes on a beam, a dodge-lit core, a hard-light glow and an overlay flare */
+.fh1{display:block;overflow:hidden}
+.fh1 img{display:block;max-width:none}
+.fh1__f{position:absolute;left:-46px;top:-1px;width:607.5px;height:397.572px;overflow:hidden;background:transparent;isolation:isolate}
+.fh1__f>*{position:absolute}
+.fh1__ht{left:-82.35px;top:-59.06px;width:712.444px;height:490.976px;object-fit:cover}
+.fh1__v>img,.fh1__p{position:absolute;width:100%;height:100%}
+.fh1__p{width:auto;height:auto}
+.fh1__ma{left:365.14px;top:79.91px;width:118.606px;height:136.954px}
+.fh1__ma>img{left:-37.59%;top:-23.51%;width:169.63%;height:151.54%}
+.fh1__mb{left:147.62px;top:203.1px;width:121.107px;height:139.843px}
+.fh1__mb>img{left:-36.2%;top:-22.3%;width:166.85%;height:149.12%}
+.fh1__mc{left:189.46px;top:40.17px;width:313.531px;height:279.672px}
+.fh1__ua{left:265.12px;top:164.68px;width:86.833px;height:59.6px}
+.fh1__ub{width:63.389px;height:43.508px}
+.fh1__ub1{left:298.8px;top:133.82px}.fh1__ub2{left:313.37px;top:188.24px}.fh1__ub3{left:378.15px;top:184.86px}.fh1__ub4{left:288.91px;top:233.31px}
+.fh1__d>img{left:-134.6%;top:-116.57%;width:369.2%;height:333.14%}
+.fh1__uc{left:259.85px;top:214.16px;width:11.442px;height:13.212px}
+.fh1__ud1,.fh1__ud2,.fh1__ud3,.fh1__ud4{width:8.567px;height:9.892px}
+.fh1__ud1{left:376.38px;top:218.96px}.fh1__ud2{left:294.51px;top:169.95px}.fh1__ud3{left:310.8px;top:223.42px}.fh1__ud4{left:285.95px;top:268.65px}
+.fh1__core,.fh1__glow,.fh1__flare{display:flex;align-items:center;justify-content:center;pointer-events:none}
+.fh1__core>span,.fh1__glow>span,.fh1__flare>span{position:relative;flex:none}
+.fh1__core>span img,.fh1__glow>span img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fh1__core{left:-55.15px;top:-403.73px;width:935.186px;height:1292.118px;mix-blend-mode:color-dodge}
+.fh1__core>span{width:1161.682px;height:656.904px;transform:rotate(75deg) scaleY(-1);box-shadow:0 1.717px 1.717px rgba(0,0,0,.25);
+  -webkit-mask:url(../img/experts/fig/home-a/how1-core-mask.svg) 326.642px 522.192px/158.917px 143.386px no-repeat;mask:url(../img/experts/fig/home-a/how1-core-mask.svg) 326.642px 522.192px/158.917px 143.386px no-repeat}
+.fh1__glow{left:calc(50% - 504.72px);top:107.6px;width:993.375px;height:854.72px;transform:translateX(-50%);mix-blend-mode:hard-light}
+.fh1__glow>span{width:865.856px;height:487.044px;opacity:.7;filter:blur(197.907px);transform:rotate(-30deg) scaleY(-1)}
+.fh1__flare{left:455.77px;top:-286.15px;width:564.25px;height:484.835px;mix-blend-mode:overlay}
+.fh1__flare>span{width:437.62px;height:525.649px;transform:rotate(-84.64deg)}
+.fh1__flare>span img{position:absolute;left:-43.99%;top:-36.62%;width:187.98%;height:173.24%}
+/* the cubes' frosted faces (a background blur in the Figma, which an exported SVG can't carry) */
+.fh1__frost{-webkit-backdrop-filter:blur(2.5px);backdrop-filter:blur(2.5px);background:rgba(170,255,250,.035);
+  clip-path:polygon(50% 3%,96% 26%,96% 74%,50% 97%,4% 74%,4% 26%)}
+.fh1__frost--a{left:365.14px;top:79.91px;width:118.606px;height:136.954px}
+.fh1__frost--b{left:147.62px;top:203.1px;width:121.107px;height:139.843px}
+/* heading block: lede 24px under the title, cards 474 / 340 tall outside their borders (130:231, 129:5384) */
+.how3__head .lede{margin-top:8px}
+@media (min-width:821px){
+  .how3 .h3c .h3c__art{height:338px}
+  .how3 .h3c:first-child .h3c__art{height:472px}
+}
+.ex-job__go{margin-right:6px}   /* arrow box 318–335px in the 358px card (130:158) */
+/* phones and tablets: scale the step-1 composition into the narrower card, let the step-2 picture cover it */
+@media (max-width:820px){
+  .fh1__f{left:50%;margin-left:-326.75px;transform-origin:326.75px 0;transform:scale(.7)}
+  .fh2 img{left:0;top:0;width:100%;height:100%}
+}
+@media (max-width:599px){
+  .fh1__f{transform:scale(.64)}
+}
+@media (max-width:820px){.fh1__frost{display:none}}

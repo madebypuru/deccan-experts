@@ -1,0 +1,54 @@
+/* Figma match overrides: help (Deccan Experts Handoff, frame 22:1973 body 22:2010). Loaded last. */
+/* Inter Display Light (300) for the pager labels; the head only loads 400-700 */
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300&display=swap");
+
+/* Body copy is Inter Display (Inter at its large optical size), as on the rest of the site (.disp) */
+.hc{font-variation-settings:"opsz" 32;font-feature-settings:"ss11" 1,"calt" 0,"liga" 0}
+.hc-nav__grp p,.hc-toc p,.hc-video figcaption,.hc-steps__n,.hc-steps h3,.hc-vid p,.hc-next b,.hc-pager small,.hc-pager b{font-family:var(--sans)}
+
+/* video frames: the glow at the Figma geometry (666x523 at -133,-75), warmed toward the Figma render's green */
+.hc-video__glow{inset:auto;left:-19.94%;top:-19.9%;width:99.7%;height:139.26%;filter:blur(48px) sepia(.25) hue-rotate(-10deg) brightness(1.15);opacity:.6}
+.hc-vid .hc-video__glow{left:-19.9%;top:-19.8%;width:99.4%;height:138.5%}
+
+/* steps: number 16px on a 24px line */
+.hc-steps__n{font-size:16px}
+.hc-steps p{color:rgba(255,255,255,.6)}
+/* Figma keeps a 78px row (two-line height) for every step in the first list */
+#create .hc-steps li:not(:last-child)>div{min-height:78px}
+
+/* FAQ: closed questions at 78%, the open one full */
+.hc-qa summary{color:rgba(246,243,240,.78)}
+.hc-qa summary:hover,.hc-qa[open] summary{color:var(--paper)}
+.hc-qa p{color:rgba(255,255,255,.6)}
+
+/* What is next / pager */
+.hc-next span{color:rgba(255,255,255,.6)}
+.hc-pager small{font-weight:300}
+
+
+/* ---------- smaller screens (the Figma is 1440 only) ---------- */
+@media (max-width:1100px){
+  .hc{grid-template-columns:200px minmax(0,1fr);column-gap:48px}
+  .hc-toc{display:none}
+}
+@media (max-width:860px){
+  .hc{display:block;padding:40px 0 96px}
+  .hc-nav{position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px 16px;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+  .hc-doc{max-width:none}
+}
+@media (max-width:600px){
+  .hc-doc h1{font-size:32px;line-height:38px;letter-spacing:-1.2px}
+  .hc-doc__lede{font-size:16px;line-height:25px}
+  .hc-sec{margin-top:56px}
+  .hc-sec h2{font-size:24px;letter-spacing:-.8px}
+  .hc-steps li{grid-template-columns:36px minmax(0,1fr)}
+  #create .hc-steps li:not(:last-child)>div{min-height:0}
+  .hc-vids{grid-template-columns:1fr;gap:24px}
+  .hc-qa summary{align-items:flex-start}
+  .hc-qa summary img{margin-top:5px}
+  .hc-next a{grid-template-columns:minmax(0,1fr) 12px;gap:4px 16px}
+  .hc-next b{grid-column:1}
+  .hc-next span{grid-column:1}
+  .hc-next img{grid-column:2;grid-row:1/span 2}
+  .hc-pager{grid-template-columns:1fr;margin-top:56px}
+}

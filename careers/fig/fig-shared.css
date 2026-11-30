@@ -1,0 +1,18 @@
+/* Figma match overrides: shared (Deccan Experts Handoff). Loaded last. */
+/* Header (129:2658) and the closing Join + footer (129:4503), on all five Experts pages.
+   "Inter Display" in the Figma = Inter at its large optical size. */
+
+/* ---------- header: the Figma's soft dark wash (img/header.png) at the top of every page ---------- */
+.ex .site-header:not(.is-over){background:url(../img/header.png) center/cover,#121212}
+.ex .site-header.is-over{background:url(../img/header.png) center/cover}
+.ex .site-header.is-over .btn{background:#f6f3f0}
+
+/* ---------- closing: Join our community ---------- */
+.exj .hx__eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.exj .hx__eyebrow i{background:#ebe5db}
+.exj h2 span{color:#ebe5db}
+
+/* ---------- footer ---------- */
+.exf h5,.exf__bar small{font-family:Inter,system-ui,sans-serif;font-variation-settings:"opsz" 32}
+.exf__news p{font-family:Inter,system-ui,sans-serif;font-variation-settings:"opsz" 32;font-size:20px;line-height:25px;letter-spacing:-.5px}
+.exf .news input::placeholder{color:rgba(246,243,240,.5)}

@@ -1,15 +1,17 @@
 /* Deccan Experts palette (from deccanexperts.ai): teal #11998e on near-black, deep greens #0b5e57 / #057168.
    Loaded last on experts.html only — re-tints the shared Careers/About pieces without touching those pages. */
+body.ex .closing{background:transparent} /* the closing has no ground of its own: glows above it run on into it */
 body.ex{
   --accent:#11998e;
   --teal:#11998e;
   --teal-deep:#0b5e57;
-  --teal-ink:#7fe0d3;
-  --bg:#0b0c0c;
+  --teal-ink:#d5edfe;
+  --bg:#121212;
+  --bg-2:#121212;
 }
 /* shared culture-code / reel bits from site.css */
-body.ex .cc__rule b{background:linear-gradient(180deg,#fff,#a7f0e4);box-shadow:0 0 10px rgba(95,224,207,.55)}
-body.ex .cc__col::after{background:radial-gradient(110% 65% at 0% 100%,rgba(110,220,205,.09),transparent 65%)}
+body.ex .cc__rule b{background:linear-gradient(180deg,#fff,#d5edfe);box-shadow:0 0 10px rgba(17,153,142,.55)}
+body.ex .cc__col::after{background:radial-gradient(110% 65% at 0% 100%,rgba(17,153,142,.09),transparent 65%)}
 body.ex .stepper__line i{box-shadow:0 0 10px rgba(17,153,142,.55)}
 body.ex .reel__bar i{background:var(--accent)}
 /* glow photos and the quality dial art are painted blue/orange — turn them toward teal */
@@ -25,7 +27,7 @@ body.ex .topbar__dot{background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.18)}
 body.ex .h3c__art{background:
   linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/52px 52px,
   linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/52px 52px,
-  radial-gradient(70% 70% at 50% 50%,rgba(17,153,142,.16),transparent 70%),#0b0d0d}
+  radial-gradient(70% 70% at 50% 50%,rgba(17,153,142,.16),transparent 70%),#121212}
 
 /* ---------- testimonials: the wall opens up (after Flighty's "View more") ---------- */
 body.ex .voices{transition:max-height 1.1s cubic-bezier(.33,1,.68,1)}

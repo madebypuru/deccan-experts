@@ -91,13 +91,29 @@
       });
       arws.forEach((a) => { a.disabled = (+a.dataset.step < 0 && cur === 0) || (+a.dataset.step > 0 && cur === years.length - 1); });
     };
+    // on wide screens the section holds in place and scrolling steps through the years, one per stretch of scroll;
+    // a click or an arrow scrolls to that year's stretch so the two stay in step
+    let st = null;
+    if (window.ScrollTrigger && matchMedia("(min-width: 901px) and (prefers-reduced-motion: no-preference)").matches) {
+      const hdr = document.querySelector(".site-header");
+      st = ScrollTrigger.create({
+        trigger: sec, pin: true, start: () => "top top+=" + (hdr ? hdr.offsetHeight : 0),
+        end: () => "+=" + Math.round(innerHeight * .55 * (years.length - 1)),
+        onUpdate: (s) => { const i = Math.round(s.progress * (years.length - 1)); if (i !== cur) open(i); },
+      });
+    }
+    const go = (i) => {
+      if (!st) return open(i);
+      i = Math.max(0, Math.min(years.length - 1, i));
+      scrollTo({ top: st.start + (st.end - st.start) * i / (years.length - 1) + 1, behavior: "smooth" });
+    };
     // pointing at a year opens it, and it stays open after the pointer leaves; click and keyboard do the same
     years.forEach((y, i) => {
-      y.addEventListener("pointerenter", () => open(i));
-      y.querySelector("button").addEventListener("click", () => open(i));
-      y.querySelector("button").addEventListener("focus", () => open(i));
+      if (!st) y.addEventListener("pointerenter", () => open(i));
+      y.querySelector("button").addEventListener("click", () => go(i));
+      y.querySelector("button").addEventListener("focus", () => { if (!st) open(i); });
     });
-    arws.forEach((a) => a.addEventListener("click", () => open(cur + +a.dataset.step)));
+    arws.forEach((a) => a.addEventListener("click", () => go(cur + +a.dataset.step)));
     open(cur);
   });
   /* ---------- blog filters: show one topic's posts, or all of them ---------- */
