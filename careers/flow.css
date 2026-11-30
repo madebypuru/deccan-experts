@@ -1,54 +1,50 @@
 /* The Work as a strand field (after giga.ai "Build / Observe / Improve"): five bundles of hairlines, one per kind of
    work, converge on the model; one big word at a time; a mono tab pill below.
-   And the closing call as a ribbed-glass gradient field (after giga.ai's hero). Drawn by flow.js. */
+   And the closing call as a ribbed-glass gradient field (after giga.ai's hero). Drawn by flow.js. *//* ---------- the work ---------- */
 
-/* ---------- the work ---------- */
 .flow{position:relative;z-index:3;padding:106px 0 0}
 .flow__head{display:flex;flex-direction:column;gap:16px}
 .flow__stage{position:relative;height:720px;margin-top:8px;overflow:hidden}
 .flow__cv{position:absolute;inset:0;width:100%;height:100%}
 
 .flow__srcs{position:absolute;inset:0;pointer-events:none}
-.flow__src{position:absolute;left:0;top:0;font-size:13px;line-height:18px;color:rgba(246,243,240,.38);white-space:nowrap;pointer-events:auto;cursor:pointer;transition:color .5s}
-.flow__src:hover{color:rgba(246,243,240,.7)}
+.flow__src{position:absolute;left:0;top:0;font-size:13px;line-height:18px;color:color-mix(in srgb,var(--x-ink) 38%,transparent);white-space:nowrap;pointer-events:auto;cursor:pointer;transition:color .5s}
+.flow__src:hover{color:color-mix(in srgb,var(--x-ink) 70%,transparent)}
 .flow__src.is-on{color:#fff}
 
 .flow__node{position:absolute;left:0;top:0;display:flex;align-items:center;gap:14px;transform:translateY(-50%);pointer-events:none}
 .flow__node i{width:10px;height:10px;margin-left:-5px;background:#fff;box-shadow:0 0 0 4px rgba(127,224,211,.12),0 0 22px rgba(127,224,211,.8)}
-.flow__node span{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:rgba(246,243,240,.6)}
+.flow__node span{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:color-mix(in srgb,var(--x-ink) 60%,transparent)}
 
 .flow__copies{position:absolute;left:50%;top:9%;width:620px;transform:translateX(-50%);text-align:center;pointer-events:none}
 .flow__copy{position:absolute;left:0;right:0;top:0;opacity:0;transform:translateY(14px);filter:blur(10px);transition:opacity .6s,transform .9s cubic-bezier(.33,1,.68,1),filter .6s}
 .flow__copy.is-on{position:relative;opacity:1;transform:none;filter:none;transition-delay:.12s}
-.flow__kind{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:#d5edfe}
+.flow__kind{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;color:var(--x-accent-ink)}
 .flow__word{margin:10px 0 14px;font-family:var(--display);font-weight:400;font-size:92px;line-height:1;letter-spacing:-.055em;color:#fff;font-feature-settings:"calt" 0,"liga" 0}
-.flow__line{max-width:460px;margin:0 auto;font-size:15.5px;line-height:24px;color:rgba(246,243,240,.62)}
+.flow__line{max-width:460px;margin:0 auto;font-size:15.5px;line-height:24px;color:color-mix(in srgb,var(--x-ink) 62%,transparent)}
 
-.flow__bar{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);display:flex;gap:6px;padding:5px;border:1px solid rgba(255,255,255,.12);border-radius:6px;background:rgba(18,18,18,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.flow__bar{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);display:flex;gap:6px;padding:5px;border:1px solid var(--x-stroke-strong);border-radius:6px;background:color-mix(in srgb,var(--x-ground) 72%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 .flow__tabs{display:flex;gap:2px}
-.flow__tab{height:32px;padding:0 14px;border-radius:3px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:rgba(246,243,240,.45);transition:background .3s,color .3s}
-.flow__tab:hover{color:rgba(246,243,240,.8)}
+.flow__tab{height:32px;padding:0 14px;border-radius:3px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:color-mix(in srgb,var(--x-ink) 45%,transparent);transition:background .3s,color .3s}
+.flow__tab:hover{color:color-mix(in srgb,var(--x-ink) 80%,transparent)}
 .flow__tab[aria-selected="true"]{background:rgba(255,255,255,.1);color:#fff}
-.flow__cta{display:flex;align-items:center;gap:8px;height:32px;padding:0 14px;border:1px solid rgba(17,153,142,.3);border-radius:3px;background:rgba(17,153,142,.16);font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:#fff;transition:background .3s}
-.flow__cta:hover{background:rgba(17,153,142,.3)}
-.flow__cta img{width:9px;height:9px}
+.flow__cta{display:flex;align-items:center;gap:8px;height:32px;padding:0 14px;border:1px solid color-mix(in srgb,var(--x-accent) 30%,transparent);border-radius:3px;background:color-mix(in srgb,var(--x-accent) 16%,transparent);font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:#fff;transition:background .3s}
+.flow__cta:hover{background:color-mix(in srgb,var(--x-accent) 30%,transparent)}
+.flow__cta img{width:9px;height:9px}/* ---------- closing: ribbed-glass gradient field ---------- */
 
-/* ---------- closing: ribbed-glass gradient field ---------- */
-.closer{position:relative;z-index:2;height:min(820px,100vh);min-height:640px;overflow:hidden;display:flex;align-items:center;background:#121212}
+.closer{position:relative;z-index:2;height:min(820px,100vh);min-height:640px;overflow:hidden;display:flex;align-items:center;background:var(--x-ground)}
 .closer__field{position:absolute;inset:0;width:100%;height:100%}
-.closer__shade{position:absolute;inset:0;pointer-events:none;background:
-  linear-gradient(180deg,var(--bg) 0%,rgba(18,18,18,0) 22%,rgba(18,18,18,0) 70%,var(--bg-2) 100%),
-  linear-gradient(90deg,rgba(18,18,18,.72) 0%,rgba(18,18,18,.2) 50%,rgba(18,18,18,0) 75%)}
+.closer__shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,color-mix(in srgb,var(--x-ground) 0%,transparent) 22%,color-mix(in srgb,var(--x-ground) 0%,transparent) 70%,var(--bg-2) 100%),
+  linear-gradient(90deg,color-mix(in srgb,var(--x-ground) 72%,transparent) 0%,color-mix(in srgb,var(--x-ground) 20%,transparent) 50%,color-mix(in srgb,var(--x-ground) 0%,transparent) 75%)}
 .closer__in{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:28px}
-.closer__eyebrow{display:flex;align-items:center;gap:10px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:rgba(235,229,219,.7)}
-.closer__eyebrow i{width:6px;height:6px;border-radius:50%;background:#ebe5db;box-shadow:0 0 0 3px rgba(235,229,219,.14);animation:ex-blink 2.4s ease-in-out infinite}
+.closer__eyebrow{display:flex;align-items:center;gap:10px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:color-mix(in srgb,var(--x-ink-warm) 70%,transparent)}
+.closer__eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--x-ink-warm);box-shadow:0 0 0 3px color-mix(in srgb,var(--x-ink-warm) 14%,transparent);animation:ex-blink 2.4s ease-in-out infinite}
 .closer h2{max-width:760px;font-family:var(--display);font-weight:400;font-size:76px;line-height:1.02;letter-spacing:-.055em;color:#fff;font-feature-settings:"calt" 0,"liga" 0}
-.closer h2 em{font-family:var(--display-italic);font-style:italic;color:#ebe5db;letter-spacing:-.04em}
+.closer h2 em{font-family:var(--display-italic);font-style:italic;color:var(--x-ink-warm);letter-spacing:-.04em}
 .closer__ctas{display:flex;flex-direction:column;width:300px}
 .closer__ctas .hx__cta--a{margin-left:0}
-.closer__ctas .hx__cta--b{margin-left:0}
+.closer__ctas .hx__cta--b{margin-left:0}/* phones: a plain stacked fallback (not tuned yet) */
 
-/* phones: a plain stacked fallback (not tuned yet) */
 @media (max-width:820px){
   .flow{padding-top:72px}
   .flow__stage{height:640px}
@@ -58,5 +54,4 @@
   .flow__bar{left:16px;right:16px;transform:none;overflow-x:auto}
   .flow__cta{display:none}
   .closer h2{font-size:44px}
-  .closer__ctas{width:100%}
-}
+  .closer__ctas{width:100%}}

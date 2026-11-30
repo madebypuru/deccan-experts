@@ -13,19 +13,21 @@
     io.observe(el);
   };
   const splitWords = el => {
+    if (el.dataset.split) return $$("span[data-w]", el);   // already split before first paint (inline script in the page)
     const walk = node => {
       if (node.nodeType === 3) {
         const frag = document.createDocumentFragment();
         node.textContent.split(/(\s+)/).forEach(w => {
           if (!w) return;
           if (/^\s+$/.test(w)) frag.append(w);
-          else { const s = document.createElement("span"); s.style.display = "inline-block"; s.textContent = w; frag.append(s); }
+          else { const s = document.createElement("span"); s.style.display = "inline-block"; s.dataset.w = ""; s.textContent = w; frag.append(s); }
         });
         node.replaceWith(frag);
       } else [...node.childNodes].forEach(walk);
     };
     walk(el);
-    return $$("span", el);
+    el.dataset.split = "1";
+    return $$("span[data-w]", el);
   };
 
   /* ---------- reveals ---------- */

@@ -1,75 +1,65 @@
-/* Figma match overrides: home-b (Deccan Experts Handoff). Loaded last. */
-/* Home sections 5–9: How experts help AI learn (130:630), Why Deccan (130:714), Voices (130:1072),
-   Blogs (130:1220), FAQ (130:1293). "Inter Display" in the Figma = Inter at its large optical size. */
+/* Figma match overrides: home-b (Deccan Experts Handoff). Loaded last. *//* Home sections 5–9: How experts help AI learn (130:630), Why Deccan (130:714), Voices (130:1072),
+   Blogs (130:1220), FAQ (130:1293). "Inter Display" in the Figma = Inter at its large optical size. *//* section headings: upright Season Mix throughout (the Figma has no italic words) */
 
-/* section headings: upright Season Mix throughout (the Figma has no italic words) */
-#work .h2 .ex-it,.why .h2 .ex-it,#voices .h2 .ex-it,#blogs .h2 .ex-it{font-family:var(--display);font-style:normal;letter-spacing:-1.44px}
+#work .h2 .ex-it,.why .h2 .ex-it,#voices .h2 .ex-it,#blogs .h2 .ex-it{font-family:var(--display);font-style:normal;letter-spacing:-1.44px}/* ---------- 5 · How experts help AI learn ---------- */
 
-/* ---------- 5 · How experts help AI learn ---------- */
 #work{padding-bottom:106px}
 #work .flow__head,#work .tw{width:min(1075px,100% - 2*var(--gutter))}
-#work .tw{margin-top:82px;background:rgba(255,255,255,.01)}
+#work .tw{margin-top:82px;background:var(--x-glass)}
 #work .tw__stage{background:none;overflow:hidden}
-#work .tw__panel{margin-bottom:-57px} /* the stage shows 433px of the 526px scene, as in the Figma */
-#work .tw__tab.is-on .tw__n{color:#d5edfe}
-#work .tw__fill{background:#11998e;box-shadow:0 0 8px rgba(17,153,142,.7)}
+#work .tw__panel{margin-bottom:-57px}/* the stage shows 433px of the 526px scene, as in the Figma */ 
+#work .tw__tab.is-on .tw__n{color:var(--x-accent-ink)}
+#work .tw__fill{background:var(--x-accent);box-shadow:0 0 8px color-mix(in srgb,var(--x-accent) 70%,transparent)}/* ---------- 6 · Why Deccan ---------- */
 
-/* ---------- 6 · Why Deccan ---------- */
 .why{gap:34px}
 .why__head>div{gap:26px}
 .why__grid{grid-template-columns:minmax(0,1fr) 537px}
 .why__grid::before{left:calc(100% - 537.5px);margin-left:0;background:linear-gradient(180deg,transparent 8%,rgba(166,236,232,.26) 50%,transparent 92%)}
 .why__grid::after{background:linear-gradient(90deg,transparent 10%,rgba(166,236,232,.26) 50%,transparent 90%)}
 .ui-doc,.ui-day{max-width:473px}
-.why .ui-doc__k,.why .ui-doc__who span,.why .ui-doc__done>span,.why .ui-day__ruler,.why .ui-day__lanes em,.why .ui-day__tip,
-.why .ui-cal__top,.why .ui-cal__top b,.why .ui-cal__wk,.why .ui-cal__grid>i span,.why .ui-cal__grid>i.pay::after,.why .ui-cal__chip,
-.why .ui-sel__cols em,.why .ui-sel__tag{font-family:Inter,system-ui,sans-serif;font-variation-settings:"opsz" 32}
-/* the accent is the Figma's mint */
-.why .ui-doc__t mark{background-image:linear-gradient(rgba(95,224,207,.24),rgba(95,224,207,.24));animation-name:fhb-doc-mark}
-@keyframes fhb-doc-mark{0%,6%{background-size:0% 100%;box-shadow:inset 0 -1px 0 transparent}17%,90%{background-size:100% 100%;box-shadow:inset 0 -1px 0 #5fe0cf}97%,100%{background-size:100% 100%;box-shadow:inset 0 -1px 0 transparent;background-color:transparent}}
-.why .ui-doc__pin path{stroke:rgba(95,224,207,.7)}
-.why .ui-doc__note{border-color:rgba(95,224,207,.32)}
-.why .ui-doc__who b{background:rgba(95,224,207,.2);color:#a7f0e4}
-.why .ui-doc__ok{border-color:rgba(95,224,207,.55);color:#a7f0e4}
+.why .ui-doc__k,.why .ui-doc__who span,.why .ui-doc__done>span,.why .ui-day__ruler,.why .ui-day__lanes em,.why .ui-day__tip,.why .ui-cal__top,.why .ui-cal__top b,.why .ui-cal__wk,.why .ui-cal__grid>i span,.why .ui-cal__grid>i.pay::after,.why .ui-cal__chip,.why .ui-sel__cols em,.why .ui-sel__tag{font-family:Inter,system-ui,sans-serif;font-variation-settings:"opsz" 32}/* the accent is the Figma's mint */
+
+.why .ui-doc__t mark{background-image:linear-gradient(color-mix(in srgb,var(--x-accent-mint) 24%,transparent),color-mix(in srgb,var(--x-accent-mint) 24%,transparent));animation-name:fhb-doc-mark}
+@keyframes fhb-doc-mark{0%,6%{background-size:0% 100%;box-shadow:inset 0 -1px 0 transparent}17%,90%{background-size:100% 100%;box-shadow:inset 0 -1px 0 var(--x-accent-mint)}97%,100%{background-size:100% 100%;box-shadow:inset 0 -1px 0 transparent;background-color:transparent}}
+.why .ui-doc__pin path{stroke:color-mix(in srgb,var(--x-accent-mint) 70%,transparent)}
+.why .ui-doc__note{border-color:color-mix(in srgb,var(--x-accent-mint) 32%,transparent)}
+.why .ui-doc__who b{background:color-mix(in srgb,var(--x-accent-mint) 20%,transparent);color:#a7f0e4}
+.why .ui-doc__ok{border-color:color-mix(in srgb,var(--x-accent-mint) 55%,transparent);color:#a7f0e4}
 .why .ui-day__lanes i{background:rgba(255,255,255,.04)}
 .why .ui-day__lanes li.is-now em{color:#a7f0e4}
-.why .ui-day__lanes b.ui-day__drag{background:#5fe0cf;box-shadow:0 0 12px rgba(95,224,207,.55)}
+.why .ui-day__lanes b.ui-day__drag{background:var(--x-accent-mint);box-shadow:0 0 12px color-mix(in srgb,var(--x-accent-mint) 55%,transparent)}
 .why .ui-day__tip{color:#a7f0e4}
-.why .ui-day__tip>span{border-color:rgba(95,224,207,.45)}
-.why .ui-cal__grid>i.pay{border-color:rgba(95,224,207,.55)}
-.why .ui-cal__grid>i.pay::after{color:#5fe0cf}
-.why .ui-cal__chip{border-color:rgba(95,224,207,.5);color:#a7f0e4}
-.why .ui-sel__cols .is-in .dots i{background:#5fe0cf;box-shadow:0 0 0 4px rgba(95,224,207,.12),0 0 14px rgba(95,224,207,.9)}
+.why .ui-day__tip>span{border-color:color-mix(in srgb,var(--x-accent-mint) 45%,transparent)}
+.why .ui-cal__grid>i.pay{border-color:color-mix(in srgb,var(--x-accent-mint) 55%,transparent)}
+.why .ui-cal__grid>i.pay::after{color:var(--x-accent-mint)}
+.why .ui-cal__chip{border-color:color-mix(in srgb,var(--x-accent-mint) 50%,transparent);color:#a7f0e4}
+.why .ui-sel__cols .is-in .dots i{background:var(--x-accent-mint);box-shadow:0 0 0 4px color-mix(in srgb,var(--x-accent-mint) 12%,transparent),0 0 14px color-mix(in srgb,var(--x-accent-mint) 90%,transparent)}
 .why .ui-sel__cols .is-in em{color:#a7f0e4}
-.why .ui-sel__tag{border-color:rgba(95,224,207,.5);color:#a7f0e4}
+.why .ui-sel__tag{border-color:color-mix(in srgb,var(--x-accent-mint) 50%,transparent);color:#a7f0e4}/* ---------- 7 · Voices from the network ---------- */
 
-/* ---------- 7 · Voices from the network ---------- */
-#voices .voices{margin-top:50px} /* 94px from the title to the wall's frame */
+#voices .voices{margin-top:50px}/* 94px from the title to the wall's frame */ 
 #voices .voices__wall{gap:18px}
 #voices .vc--v{aspect-ratio:290/321}
 #voices .vc--tall{aspect-ratio:290/377}
 #voices .vc--p{aspect-ratio:290/193}
 #voices .vc__tag{font-family:Inter,system-ui,sans-serif;font-variation-settings:"opsz" 32}
 #voices .vc__src{font-weight:700}
-#voices .vc__read{color:#7fe0d3}
+#voices .vc__read{color:#7fe0d3}/* ---------- 8 · Blogs and insights ---------- */
 
-/* ---------- 8 · Blogs and insights ---------- */
 #blogs .ex-blogs__grid{gap:0}
 #blogs .post__img{margin-bottom:0}
-#blogs .post__t,#blogs .post__d{max-width:317px} /* the Figma sets both at 301px of text */
-#blogs .post__t{font-family:Inter,system-ui,sans-serif;font-variation-settings:"opsz" 32;font-weight:400;font-size:21px;line-height:26.25px;letter-spacing:-.7px}
+#blogs .post__t,#blogs .post__d{max-width:317px}/* the Figma sets both at 301px of text */ 
+#blogs .post__t{font-family:Inter,system-ui,sans-serif;font-variation-settings:"opsz" 32;font-weight:400;font-size:21px;line-height:26.25px;letter-spacing:-.7px}/* ---------- 9 · FAQ ---------- */
 
-/* ---------- 9 · FAQ ---------- */
 .ex #faq.faq{gap:0}
-#faq .faq__title{color:rgba(246,243,240,.82)}
+#faq .faq__title{color:color-mix(in srgb,var(--x-ink) 82%,transparent)}
 #faq .ex-faq__head .lede{max-width:364px;font-variation-settings:normal}
 #faq .ex-faq__mail{align-self:flex-start;font-size:16px;line-height:23px;letter-spacing:-.176px;color:var(--paper);text-decoration:underline;text-underline-position:from-font}
 #faq .qa__n{font-family:Inter,system-ui,sans-serif;font-variation-settings:"opsz" 32}
 
 @media (max-width:1200px){
   .why__grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  .why__grid::before{left:50%}
-}
+  .why__grid::before{left:50%}}
 @media (max-width:820px){
   #work{padding-bottom:72px}
   #work .tw{margin-top:32px}
@@ -78,5 +68,4 @@
   .why__grid{grid-template-columns:minmax(0,1fr)}
   #voices .voices{margin-top:0}
   #voices .voices__wall{gap:16px}
-  #blogs .ex-blogs__grid{gap:16px}
-}
+  #blogs .ex-blogs__grid{gap:16px}}

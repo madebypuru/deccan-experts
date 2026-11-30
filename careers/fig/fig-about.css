@@ -1,74 +1,61 @@
-/* Figma match overrides: about (Deccan Experts Handoff, About 1:7271). Loaded last. */
-@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300&display=swap");
+/* Figma match overrides: about (Deccan Experts Handoff, About 1:7271). Loaded last. *//* "Inter Display" in the frame = Inter at its display optical size */
 
-/* "Inter Display" in the frame = Inter at its display optical size */
 .ab-hero .eyebrow,.ab-hero__side p,.ab-mission .eyebrow,.ab-ap .eyebrow,.ab-ap__cell p,.ab-ap__tags li,
 .ab-num .eyebrow,.ab-num__cell b,.ab-num__cell span,.ab-jr .eyebrow,.ab-yr__btn b,.ab-yr__btn span,.ab-yr__more p,
 .ex-team .eyebrow,.ex-team .lead__head .disp,.ab-ev .eyebrow,.ab-ev__lede,.ab-ev__panel small,.ab-ev__panel h3,
-.ab-ev__row h3,.ab-ev__row span,.ab-ev__row em,.ex-office .eyebrow{font-variation-settings:"opsz" 32}
+.ab-ev__row h3,.ab-ev__row span,.ab-ev__row em,.ex-office .eyebrow{font-variation-settings:"opsz" 32}/* Hero 1:7275: eyebrow, 16px, heading; photos 64px below the heading */
 
-/* Hero 1:7275: eyebrow, 16px, heading; photos 64px below the heading */
-.ab-hero h1{margin:16px 0 0}
-
-/* Mission 1:7322: the frame follows the hero photos directly, with its 120px gap below; the green glow (Figma image),
+.ab-hero h1{margin:16px 0 0}/* Mission 1:7322: the frame follows the hero photos directly, with its 120px gap below; the green glow (Figma image),
    1464x1000 at -19,98 in a 1440x1098 frame */
-.ab-mission{margin:0 0 120px}
-.ab-mission__bg img{left:-1.32%;top:8.93%;width:101.67%;height:91.07%}
 
-/* Approach 1:7492: 120px above and below; numbers 1:7538: its 435px frame centres the content, 70px above and below */
+.ab-mission{margin:0 0 120px}
+.ab-mission__bg img{left:-1.32%;top:8.93%;width:101.67%;height:91.07%}/* Approach 1:7492: 120px above and below; numbers 1:7538: its 435px frame centres the content, 70px above and below */
+
 .ab-ap{padding:120px 0}
 .ab-num{padding:70px 0}
 .ab-ap__cell h3{font-family:var(--sans);font-weight:500;font-variation-settings:"opsz" 32}
 .ab-ap__tags li{font-family:var(--sans);font-weight:300}
 .ab-num__cell b{font-family:var(--sans);font-weight:300}
-.ab-num__cell span{font-weight:300}
+.ab-num__cell span{font-weight:300}/* Journey 1:7684: 70 + 120px from the numbers (the section pins under the header, so most of that gap sits above it) */
 
-/* Journey 1:7684: 70 + 120px from the numbers (the section pins under the header, so most of that gap sits above it) */
 .ab-num{padding-bottom:134px}
 .ab-jr{padding:56px 0 120px}
 .ab-jr__arw{box-shadow:inset 0 0 0 1px #414141}
 .ab-yr__btn b{font-family:var(--sans);font-weight:400}
-.ab-yr__btn span{font-family:var(--sans);font-weight:300}
-/* the ruler: 11 ticks across the full column, from the year's line to the next one's */
+.ab-yr__btn span{font-family:var(--sans);font-weight:300}/* the ruler: 11 ticks across the full column, from the year's line to the next one's */
+
 .ab-yr__ruler{-webkit-mask-image:none;mask-image:none}
 .ab-yr__ruler i:last-child{display:none}
 .ab-yr:first-child .ab-yr__ruler{padding-left:0}
-.ab-yr__more{width:min(284px,100%)}
+.ab-yr__more{width:min(284px,100%)}/* Team 129:606 */
 
-/* Team 129:606 */
 .ex-team .lead__head .h2{font-size:36px;line-height:48.96px;letter-spacing:-2px}
 .ex-team .lead__glow>div{opacity:.6;transform:rotate(6.39deg);-webkit-mask-image:none;mask-image:none}
 .ex-team .lead__glow img{object-fit:cover;object-position:center;filter:blur(58px);opacity:.6}
 @media (min-width:821px){
   .ex-team.lead{padding-left:0;align-items:center;gap:67px}
   .ex-team .region{width:1394px;max-width:100%}
-  .ex-team .crew{-webkit-mask-image:linear-gradient(90deg,transparent,#000 64px,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(90deg,transparent,#000 64px,#000 calc(100% - 64px),transparent)}
-}
+  .ex-team .crew{-webkit-mask-image:linear-gradient(90deg,transparent,#000 64px,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(90deg,transparent,#000 64px,#000 calc(100% - 64px),transparent)}}/* Events 1:8127 */
 
-/* Events 1:8127 */
 .ab-ev{padding:120px 0}
 .ab-ev__lede{font-size:20px}
 .ab-ev__panel small{font-family:var(--sans);font-weight:300}
 .ab-ev__panel h3{font-family:var(--sans);font-weight:400}
 .ab-ev__row h3{font-family:var(--sans);font-weight:500}
 .ab-ev__row span{font-family:var(--sans);font-weight:300}
-.ab-ev__row em{font-family:var(--sans);font-weight:300;letter-spacing:.5px;color:rgba(246,243,240,.6)}
+.ab-ev__row em{font-family:var(--sans);font-weight:300;letter-spacing:.5px;color:color-mix(in srgb,var(--x-ink) 60%,transparent)}/* We're hiring 1:8128: the call is 34px on two lines 43px apart, centred on the frame; the glow is a small green one low right */
 
-/* We're hiring 1:8128: the call is 34px on two lines 43px apart, centred on the frame; the glow is a small green one low right */
 .ex-office .office__cta h2{font-size:34px;line-height:42.96px;padding-block:3px;letter-spacing:-2px}
 .ex-office .office__cta{gap:16px}
 @media (min-width:1201px){
   .ex-office .office__cta{left:674px;top:474.76px}
   .ex-office .office__glow{left:calc(50% + 319px);top:1006px;width:681.4px;height:656.2px;transform:translate(-50%,-50%) rotate(30deg);opacity:.48;-webkit-mask-image:none;mask-image:none}
-  body.ex .ex-office .office__glow img{object-fit:cover;object-position:center;filter:blur(128px)}
-}
+  body.ex .ex-office .office__glow img{object-fit:cover;object-position:center;filter:blur(128px)}}/* Smaller screens: the frame is desktop only, so the grids fold up rather than squeeze */
 
-/* Smaller screens: the frame is desktop only, so the grids fold up rather than squeeze */
 @media (max-width:1100px){
   .ab-num__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ab-num__cell:nth-child(3){border-left:0}
-  .ab-num__cell:nth-child(n+3){border-top:1px solid var(--line)}
-}
+  .ab-num__cell:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:760px){
   .ab-ap,.ab-ev{padding:72px 0}
   .ab-num{padding:40px 0 72px}
@@ -77,8 +64,8 @@
   .ab-ap__cell{min-height:0;padding:28px 4px}
   .ab-ap__cell+.ab-ap__cell{border-left:0;border-top:1px solid var(--line)}
   .ab-num__cell{padding:28px 16px 24px}
-  .ab-num__cell b{font-size:32px}
-  /* journey: no pin here, so every year shows in full, one under the other */
+  .ab-num__cell b{font-size:32px}/* journey: no pin here, so every year shows in full, one under the other */
+  
   .ab-jr{padding:0 0 72px}
   .ab-jr__head{margin-bottom:40px}
   .ab-jr__nav,.ab-yr__ruler{display:none}
@@ -93,5 +80,4 @@
   .ab-ev__feat figure{aspect-ratio:3/2}
   .ab-ev__row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:20px}
   .ab-ev__row h3{flex-basis:100%}
-  .ab-ev__row em{margin-left:auto}
-}
+  .ab-ev__row em{margin-left:auto}}

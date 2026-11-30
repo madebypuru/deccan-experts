@@ -1,15 +1,10 @@
-/* Figma match overrides: blog (Deccan Experts Handoff). Loaded last. */
+/* Figma match overrides: blog (Deccan Experts Handoff). Loaded last. *//* Blog v2 / Main Content 22:260 *//* Heading 22:267 is two lines with a 2px row gap (118.5px tall), so the tabs sit 88px below that */
 
-/* Blog v2 / Main Content 22:260 */
-/* Heading 22:267 is two lines with a 2px row gap (118.5px tall), so the tabs sit 88px below that */
-.bl-hero__head{margin-bottom:90.5px}
+.bl-hero__head{margin-bottom:90.5px}/* Post meta and titles are Inter Display in the frame (not Season Sans) */
 
-/* Post meta and titles are Inter Display in the frame (not Season Sans) */
-.bl-card__meta,.bl-card__t{font-family:var(--sans);font-variation-settings:"opsz" 32;font-feature-settings:"calt" 0,"liga" 0}
+.bl-card__meta,.bl-card__t{font-family:var(--sans);font-variation-settings:"opsz" 32;font-feature-settings:"calt" 0,"liga" 0}/* Photos are shown as is: no desaturation */
 
-/* Photos are shown as is: no desaturation */
-.bl-card__img img{filter:none}
+.bl-card__img img{filter:none}/* Featured post 67:3153: the title breaks after "Yesterday." */
 
-/* Featured post 67:3153: the title breaks after "Yesterday." */
 .bl-card--lead .bl-card__t br{display:block}
 @media (max-width:1100px){.bl-card--lead .bl-card__t br{display:none}}

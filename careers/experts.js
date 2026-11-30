@@ -59,7 +59,7 @@
     // at rest a card shows level, title and rate; the description, terms and Apply open on hover / focus
     const card = ([t, d, where, hrs, lvl, rate]) => `<a class="ex-job" href="#apply">
         <span class="ex-job__lvl">${lvl}</span>
-        <h4>${esc(t)}</h4>
+        <h3>${esc(t)}</h3>
         <span class="ex-job__more"><span><span class="ex-job__d">${esc(d)}</span><span class="ex-job__meta">${where} · ${hrs}</span></span></span>
         <span class="ex-job__foot"><span class="ex-job__rate">$${rate}<small>/hr</small></span><span class="ex-job__go"><em>Apply</em><img src="img/arrow-ne.svg" alt=""></span></span>
       </a>`;

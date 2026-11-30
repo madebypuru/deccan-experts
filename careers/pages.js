@@ -88,6 +88,9 @@
       years.forEach((y, k) => {
         y.classList.toggle("is-on", k === cur);
         y.querySelector("button").setAttribute("aria-pressed", k === cur);
+        // a closed year's story is blurred on wide screens: keep it out of the accessibility tree until it opens
+        const more = y.querySelector(".ab-yr__more");
+        if (more) more.toggleAttribute("aria-hidden", k !== cur && matchMedia("(min-width: 761px)").matches);
       });
       arws.forEach((a) => { a.disabled = (+a.dataset.step < 0 && cur === 0) || (+a.dataset.step > 0 && cur === years.length - 1); });
     };

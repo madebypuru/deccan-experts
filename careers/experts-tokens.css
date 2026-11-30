@@ -1,0 +1,56 @@
+/* Experts v3 design system (handoff Figma KoFYxW4VLfDtxYScB1rR9W, page "Home — Experts v3"): the designer's variables,
+   by their Figma names and values. These are the source of truth; the --x-* names below point at them where equal. */
+body.ex{
+  --bg-base:#121212; --bg-page:#181818;
+  --text-primary:#f6f3f0; --text-secondary:rgba(246,243,240,.7); --text-tertiary:rgba(246,243,240,.48); --text-on-action:#181818;
+  --action-primary:#f6f3f0;
+  --surface-1:rgba(255,255,255,.012); --surface-2:rgba(255,255,255,.04); --surface-3:rgba(255,255,255,.09); --surface-glass:rgba(255,255,255,.55);
+  --line-subtle:rgba(255,255,255,.078); --line-default:rgba(255,255,255,.12); --line-strong:rgba(255,255,255,.18); --line-stronger:rgba(255,255,255,.28);
+  --accent-teal:#11998e; --accent-bright:#5fe0cf; --accent-soft:#a7f0e4; --accent-wash:rgba(17,153,142,.1); --accent-line:rgba(95,224,207,.5);
+  --status-recording:#ff5b4d;
+  --space-2:2px; --space-4:4px; --space-6:6px; --space-8:8px; --space-10:10px; --space-12:12px; --space-16:16px; --space-20:20px; --space-24:24px;
+  --space-32:32px; --space-40:40px; --space-48:48px; --space-56:56px; --space-64:64px; --space-80:80px; --space-104:104px; --space-112:112px;
+  --radius-xs:2px; --radius-sm:4px; --radius-md:8px; --radius-full:999px;
+}
+
+/* Deccan Experts tokens — the single source for colour, surface, wash, grain and nav values on the five Experts pages.
+   Spec and sources: EXPERTS-SYSTEM.md. Change a value here, not in a component. Loaded right after site.css. */
+body.ex{
+  /* ground and ink */
+  --x-ground:var(--bg-base);
+  --x-ink:var(--text-primary);
+  --x-ink-warm:#ebe5db;
+  --x-ink-2:rgba(255,255,255,.72);
+  --x-ink-3:rgba(255,255,255,.6);
+  --x-ink-4:rgba(255,255,255,.5);
+  /* accent: Experts teal */
+  --x-accent:var(--accent-teal);
+  --x-accent-deep:#0b5e57;
+  --x-accent-mint:var(--accent-bright);
+  --x-accent-ink:#d5edfe;
+  /* strokes and glass */
+  --x-stroke-soft:rgba(255,255,255,.06);
+  --x-stroke:rgba(255,255,255,.08);
+  --x-stroke-strong:rgba(255,255,255,.12);
+  --x-glass:rgba(255,255,255,.01);
+  --x-glass-on:rgba(255,255,255,.03);
+  --x-glass-blur:20px;
+  /* washes (deccan.ai formula: a pre-blurred crop of a painting) and grain */
+  --x-wash-opacity:.1;
+  --x-grain-opacity:.5;
+  /* layout and nav */
+  --x-nav-h:76px;
+  --x-section-y:106px;
+
+  /* the shared site variables point at the tokens */
+  --bg:var(--x-ground);
+  --bg-2:var(--x-ground);
+  --paper:var(--x-ink);
+  --line:var(--x-stroke-strong);
+  --muted:var(--x-ink-3);
+  --accent:var(--x-accent);
+  --teal:var(--x-accent);
+  --teal-deep:var(--x-accent-deep);
+  --teal-ink:var(--x-accent-ink);
+  --hdr:var(--x-nav-h);
+}
